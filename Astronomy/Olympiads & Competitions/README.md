@@ -12,8 +12,9 @@
 4. International Remote Astronomy Olympiad (IRAO)
 
 # International Level (Offline) :
-1.International Olympiad on Astronomy and Astrophysics (IOAA)
+1. International Olympiad on Astronomy and Astrophysics (IOAA) 
 2. International Olympiad on Astronomy and Astrophysics for Juniors (IOAA-Jr)
 3. Open World Astronomy Olympiad (OWAO)
 4. International Astronomy Olympiad (IAO)
 5. Asia-Pacific Astronomy Olympiad (APHO)
+
