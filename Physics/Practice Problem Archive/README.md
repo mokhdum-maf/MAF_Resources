@@ -1,1 +1,10 @@
+1. [Physics Cup Archive](https://physicscup.ee/archive/)
+2. [Physics Brawl Online Archive](https://physicsbrawl.org/archive)
+3. [IPhO Problems and Solutions](https://olimpicos.net/ipho/)
+4. [APhO Problems and Solutions](https://olimpicos.net/apho/)
+5. [EuPhO Archive](https://eupho.ee/archive/)
+6. [BdPhO Past Question Papers](https://bdpho.org/past-paper)
+7. [BPhO Question Banks](https://www.bpho.org.uk/Resources/bank.html)
+8. [AAPT Past Exams](https://www.aapt.org/Common2022/pastexams.cfm)
+9. []()
 
